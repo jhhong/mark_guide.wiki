@@ -1,1 +1,1 @@
-Welcome to the mark_guide wiki!
+만나교회 통번역 사이트 가이드 wiki
